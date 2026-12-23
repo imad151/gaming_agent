@@ -1,0 +1,32 @@
+{
+ "commit": null,
+ "uncommitted": null,
+ "games_json": "8c990b654118963c",
+ "games": [
+  "coin_dash",
+  "off_line"
+ ],
+ "agent": "/mnt/c/Users/lappy/Desktop/gaming_agent_kaggle/agents/random_agent.py",
+ "agent_file": "294ddf6fb93b362b",
+ "seeds": "default",
+ "minutes": 1.0,
+ "env": {
+  "GGA_HEADLESS": "1"
+ },
+ "env_not_recorded": [],
+ "host": "DESKTOP-TB3GM0A",
+ "cpus": 20,
+ "load_start": [
+  0.0791015625,
+  0.212890625,
+  0.36572265625
+ ],
+ "started": "2026-12-20T18:57:54+0900",
+ "finished": "2026-12-20T19:00:29+0900",
+ "load_end": [
+  0.3994140625,
+  0.34033203125,
+  0.3876953125
+ ],
+ "failed": []
+}

@@ -1,0 +1,58 @@
+{
+  "toy/catch": {
+    "30": {
+      "noop": 7.8,
+      "optimal": 42.0
+    },
+    "60": {
+      "noop": 15.6,
+      "optimal": 87.0
+    },
+    "600": {
+      "noop": 164.2,
+      "optimal": 897.0
+    }
+  },
+  "toy/clicker": {
+    "30": {
+      "noop": 0.0,
+      "optimal": 60.0
+    },
+    "60": {
+      "noop": 0.0,
+      "optimal": 120.0
+    },
+    "600": {
+      "noop": 0.0,
+      "optimal": 1200.0
+    }
+  },
+  "toy/dodge": {
+    "30": {
+      "noop": 18.4,
+      "optimal": 30.0
+    },
+    "60": {
+      "noop": 35.6,
+      "optimal": 60.0
+    },
+    "600": {
+      "noop": 356.2,
+      "optimal": 600.0
+    }
+  },
+  "toy/collect": {
+    "30": {
+      "noop": 0.0,
+      "optimal": 28.2
+    },
+    "60": {
+      "noop": 0.0,
+      "optimal": 57.6
+    },
+    "600": {
+      "noop": 0.0,
+      "optimal": 605.6
+    }
+  }
+}

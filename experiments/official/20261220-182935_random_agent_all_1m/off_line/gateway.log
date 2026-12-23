@@ -1,0 +1,5 @@
+18:34:03 off_line: initializing (minutes=1.0)
+18:34:19 off_line: ready, clock running
+18:35:20 off_line: stopped at 60.0s, score=0.026888604353393086, reading={'state': 'terminal', 'value': 21, 'best_value': 21, 'best_aggregation': 'max', 'best_sampling': 'browser_animation_frame', 'metric_valid': True}
+18:35:20 off_line: replies {'replies': 299, 'refused': 0, 'skipped': 0, 'replaced': 127, 'dropped': 0, 'relaunches': 0, 'reloads': 0, 'behind': 0, 'lag': {'1': 299}}, pictures {'drawn': 1200, 'slow': 0, 'late': 0}
+18:35:20 off_line: render {'load_s': 16.0, 'episode_wall_s': 60.0, 'game_s': 60.0, 'speed': 0.999, 'wall_s': 300.0, 'wall_capped_s': None, 'input_timeouts': 0, 'state_s': {'playing': 15.0, 'terminal': 43.2}, 'observer_failures': None, 'reader_lost': None, 'hangs': 0, 'relaunch_reasons': [], 'best_by_minute': [21], 'headless': True, 'browser': '148.0.7778.96', 'gl_renderer': 'ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2 Mesa 25.2.8-0ubuntu0.24.04.4)', 'webgl': 'enabled', 'cpus': 20, 'load_1m': 1.9}

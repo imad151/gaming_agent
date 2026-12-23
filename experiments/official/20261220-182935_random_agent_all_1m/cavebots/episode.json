@@ -1,0 +1,47 @@
+{
+ "game": "cavebots",
+ "agent": "/mnt/c/Users/lappy/Desktop/gaming_agent_kaggle/agents/random_agent.py",
+ "minutes": 1.0,
+ "steps": 299,
+ "status": "ok",
+ "score": null,
+ "raw_best": null,
+ "elapsed_s": 60.0,
+ "video": "/mnt/c/Users/lappy/Desktop/gaming_agent_kaggle/experiments/official/20261220-182935_random_agent_all_1m/cavebots/video/page@5cb2f85165ac820b21cd86c6c610087a.webm",
+ "video_start_s": -16.56,
+ "reading": null,
+ "cadence_stats": {
+  "replies": 299,
+  "refused": 0,
+  "skipped": 0,
+  "replaced": 143,
+  "dropped": 0,
+  "relaunches": 0,
+  "reloads": 0,
+  "behind": 0,
+  "lag": {
+   "1": 299
+  }
+ },
+ "render_stats": {
+  "load_s": 17.6,
+  "episode_wall_s": 60.4,
+  "game_s": 60.0,
+  "speed": 0.993,
+  "wall_s": 300.0,
+  "wall_capped_s": null,
+  "input_timeouts": 0,
+  "state_s": {},
+  "observer_failures": null,
+  "reader_lost": null,
+  "hangs": 0,
+  "relaunch_reasons": [],
+  "best_by_minute": [],
+  "headless": true,
+  "browser": "148.0.7778.96",
+  "gl_renderer": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2 Mesa 25.2.8-0ubuntu0.24.04.4)",
+  "webgl": "enabled",
+  "cpus": 20,
+  "load_1m": 3.0
+ }
+}

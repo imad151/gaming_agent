@@ -1,0 +1,3 @@
+{"_comment": "Smoke test with scripts/serve_hf.py and a 0.8B model: checks the wiring, plays badly.",
+ "llm": "openai", "llm_url": "http://127.0.0.2:8001", "llm_model": "local",
+ "actor_inflight": 1, "actor_stale_s": 20, "actor_side": 448, "coach_side": 448, "coder_samples": 1, "coach_think_tokens": 64, "coach_max_tokens": 300}

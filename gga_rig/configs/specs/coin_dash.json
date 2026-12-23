@@ -1,0 +1,3 @@
+{"mode":"skill","skills":[{"name":"avoid_collect","params":{}}],"move":"dirs8","keys":{"left":"ArrowLeft","right":"ArrowRight","up":"ArrowUp","down":"ArrowDown"},"fire":"none","aim":false,
+"roles":[{"role":"me","rgb":[74,208,255],"tol":30},{"role":"good","rgb":[255,212,0],"tol":35},{"role":"bad","rgb":[255,59,59],"tol":35}],
+"start":"tap Space","restart":"tap Space","score":null,"score_box":[0,0,300,50],"ended":false}

@@ -1,0 +1,4 @@
+{"_comment": "Submission: Qwen3.8-Flash-Next on SGLang. Set the three nets once they are trained AND have won their A/B test.",
+ "llm": "openai", "llm_url": "http://127.0.0.1:8001", "llm_model": "flashnext",
+ "actor_inflight": 2, "coder_samples": 2, "coach_think_tokens": 2000,
+ "reflex_net": "", "perception_net": "", "hud_net": ""}

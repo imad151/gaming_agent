@@ -1,0 +1,31 @@
+{
+ "commit": null,
+ "uncommitted": null,
+ "games_json": "827e7180e5d774f6",
+ "games": [
+  "off_line"
+ ],
+ "agent": "/mnt/c/Users/lappy/Desktop/gaming_agent_kaggle/agents/idle_agent.py",
+ "agent_file": "e9c4306cfdaa1ea0",
+ "seeds": "default",
+ "minutes": 1.0,
+ "env": {
+  "GGA_HEADLESS": "1"
+ },
+ "env_not_recorded": [],
+ "host": "DESKTOP-TB3GM0A",
+ "cpus": 20,
+ "load_start": [
+  0.65625,
+  1.21142578125,
+  0.6748046875
+ ],
+ "started": "2026-12-20T18:36:53+0900",
+ "finished": "2026-12-20T18:38:10+0900",
+ "load_end": [
+  1.013671875,
+  1.20361328125,
+  0.71923828125
+ ],
+ "failed": []
+}

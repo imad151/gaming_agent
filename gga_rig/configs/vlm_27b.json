@@ -1,0 +1,3 @@
+{"_comment": "Development on 2x RTX 5090: scripts/serve_vllm.sh 27b-2x5090. A dense 27B answers slower than Flash-Next.",
+ "llm": "openai", "llm_url": "http://127.0.0.2:8001", "llm_model": "local",
+ "actor_inflight": 2, "actor_side": 768, "coach_side": 896, "coder_samples": 2, "coach_think_tokens": 1500}

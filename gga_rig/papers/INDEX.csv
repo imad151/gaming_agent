@@ -1,0 +1,46 @@
+arxiv_id,title,year,topic,relevance,code_url,weights_url,licence,file
+2610.28698,Scaling in Games: Continued Pre-Training For Embodied Agents In Diverse Virtual Worlds,2026,1 game VLA / scaling study,5,https://github.com/THUSI-Lab/GameScaling,https://huggingface.co/THUSI-Lab/GameScaling-9B-S3,Apache-2.0,pdf/2610.28698_scaling-in-games.pdf
+2612.08999,The Idea Gap: Why Open LLM Agents Fail New Environments,2026,2 failure analysis (Qwen3.8-Flash-Next),5,,,release claimed; URL not found,pdf/2612.08999_idea-gap.pdf
+2611.28202,AutoPILOT: A Visual Agent Harness for Real-Time Gameplay,2026,2 real-time harness,5,"https://autopilot-harness.github.io/ (code ""coming soon"")",,not released,pdf/2611.28202_autopilot.pdf
+2611.35702,From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model,2026,3 code world model,5,,,code not found,pdf/2611.35702_playsmith.pdf
+2611.24590,"Think Offline, Act in Real Time: Self-Improving Visual Game Agents through Code",2026,3 code-as-policy,5,https://github.com/TabibitoQZP/SIGame,https://modelscope.cn/models/TabibitoQZP/Qwen3.5-2B-RTC32-RL-STEP229,none stated,pdf/2611.24590_think-offline-act-realtime.pdf
+2611.18723,"Acting by Intent, Reacting by Sight: Visual Conditioned Reflexes for Real-Time VLM Agents",2026,5 fast/slow reflexes,5,,,code not found,pdf/2611.18723_vicor.pdf
+2611.37849,Apprentice: Teaching Visual Game Agents to Play with Programmatic Experts as Demonstrators and Step-Level Judges,2026,6 training with programmatic experts,5,,,code not found,pdf/2611.37849_apprentice.pdf
+2612.02332,Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games,2026,1 game VLA,4,https://github.com/LumineResearch/Lumine2,https://huggingface.co/LumineResearch/Lumine2-EN,"Apache-2.0 (code, weights); data CC-BY-4.0",pdf/2612.02332_lumine2.pdf
+2604.07429,GameWorld: Towards Standardized and Verifiable Evaluation of Multimodal Game Agents,2026,2 browser-game benchmark,4,https://github.com/gameworld-project/gameworld,,Apache-2.0 (harness); games repo none stated,pdf/2604.07429_gameworld.pdf
+2610.07127,PlaySuite: A Large-Scale Benchmark for Interactive Visual Intelligence,2026,2 game corpus,4,https://huggingface.co/datasets/Dheerraa/PlaySuite (not yet released),,non-commercial research; per-game terms,pdf/2610.07127_playsuite.pdf
+2610.02200,VISTA: A Visual Harness for Reasoning in an Interactive World,2026,2 visual harness,4,https://github.com/joshhhhhan/VISTA,,MIT,pdf/2610.02200_vista.pdf
+2603.03329,AutoHarness: improving LLM agents by automatically synthesizing a code harness,2026,3 code harness synthesis,4,,,code not found,pdf/2603.03329_autoharness.pdf
+2607.14169,When a Verified World Model Still Loses: Play-Adequacy vs Prediction-Accuracy in LLM-Synthesized Code World Models,2026,3 code world model verification,4,,,not checked,pdf/2607.14169_verified-wm-still-loses.pdf
+2611.31974,Coding4Games: Can Modern Coding Agents Play Modern Video Games?,2026,3 code-as-policy benchmark,4,https://coding4game.github.io,,not checked,pdf/2611.31974_coding4games.pdf
+2605.05138,Executable World Models for ARC-AGI-3 in the Era of Coding Agents,2026,3 executable world model,4,https://github.com/astroseger/arc-3-agents-baseline1,,MIT,pdf/2605.05138_exec-world-models-arcagi3.pdf
+2607.15439,"Do Coding Agents Need Executable World Models, Simplification, and Verification to Solve ARC-AGI-3?",2026,3 executable world model ablation,4,https://github.com/astroseger/arc-3-agents-baseline1 (predecessor repo),,not checked,pdf/2607.15439_do-coding-agents-need-ewm.pdf
+2611.26007,System-One RSI: Building Muscle Memory for Real-Time Agents through Reasoning-Guided Few-Shot Practice,2026,4 few-episode self-improvement,4,,,code not found,pdf/2611.26007_system-one-rsi.pdf
+2612.01153,Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors,2026,4 in-context RL,4,https://github.com/Fir-lat/VIMC,,MIT (repo); TabPFN licence not checked,pdf/2612.01153_visual-incontext-mc.pdf
+2611.12324,How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time,2026,4 test-time world-model training,4,https://github.com/third-intelligence/WARC,,CC0-1.0 (repo),pdf/2611.12324_mecheval-warc.pdf
+2611.24651,Piccolo: Co-Evolving Decision Models and Data through Recursive Self-Improvement,2026,5 decision models,4,https://github.com/agentscope-ai/Piccolo,https://huggingface.co/agentscope-ai/Piccolo-4B-VL,Apache-2.0,pdf/2611.24651_piccolo.pdf
+2511.04898,Real-Time Reasoning Agents in Evolving Environments,2025,5 fast/slow,4,https://github.com/SALT-NLP/RealtimeGym,,MIT,pdf/2511.04898_realtime-reasoning-gym.pdf
+2606.24470,The Latent Bridge: A Continuous Slow-Fast Channel for Real-Time Game Agents,2026,5 fast/slow latent channel,4,https://github.com/19PINE-AI/latent-bridge-games,,MIT,pdf/2606.24470_latent-bridge.pdf
+2611.30771,GameDojo: Benchmarking Real-Time Interactive Agents in Video Games,2026,6 benchmark + scripted-expert data,4,https://github.com/THUSI-Lab/GameDojo,https://huggingface.co/THUSI-Lab/GameDojo-4B,repo custom licence; paper says non-commercial; weights none stated,pdf/2611.30771_gamedojo.pdf
+2611.11136,From Game Generation to Game Playing: Fully Automated Ability Training for Vision-Language-Action Models,2026,6 synthetic games training,4,https://assettool-labs.github.io/script2play/,https://huggingface.co/GameIntelligenceLab/Script2Play-4B,none stated,pdf/2611.11136_script2play.pdf
+2501.07256,EdgeTAM: On-Device Track Anything Model,2025,7 perception,4,https://github.com/facebookresearch/EdgeTAM,https://huggingface.co/facebook/EdgeTAM,Apache-2.0,pdf/2501.07256_edgetam.pdf
+2511.16719,SAM 3: Segment Anything with Concepts,2025,7 perception,4,https://github.com/facebookresearch/sam3,https://huggingface.co/facebook/sam3,"SAM License (custom, gated)",pdf/2511.16719_sam3.pdf
+2601.04575,Scaling Behavior Cloning Improves Causal Reasoning: An Open Model for Real-Time Video Game Playing,2026,1 game BC model,3,https://github.com/elefant-ai/open-p2p,https://huggingface.co/elefantai/open-p2p,MIT,pdf/2601.04575_open-p2p-scaling-bc.pdf
+2510.23691,Game-TARS: Pretrained Foundation Models for Scalable Generalist Multimodal Game Agents,2025,1 game VLA,3,,,weights not found,pdf/2510.23691_game-tars.pdf
+2601.02427,NitroGen: An Open Foundation Model for Generalist Gaming Agents,2026,1 game VLA,3,https://github.com/MineDojo/NitroGen,https://huggingface.co/nvidia/NitroGen,NVIDIA non-commercial; dataset CC-BY-NC-4.0,pdf/2601.02427_nitrogen.pdf
+2611.18397,Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent,2026,1 game VLA,3,https://mihoyo-gamer.github.io/,,weights not found,pdf/2611.18397_gamer-vla.pdf
+2512.04797,SIMA 2: A Generalist Embodied Agent for Virtual Worlds,2025,1 game agent,3,,,closed,pdf/2512.04797_sima2.pdf
+2505.15146,lmgame-Bench: How Good are LLMs at Playing Games?,2025,2 benchmark,3,https://github.com/lmgame-org/GamingAgent,,MIT,pdf/2505.15146_lmgame-bench.pdf
+2505.18134,VideoGameBench: Can Vision-Language Models complete popular video games?,2025,2 benchmark,3,,,not checked,pdf/2505.18134_videogamebench.pdf
+2610.24282,ROAR: Benchmarking LMM Agents under Real-Time Constraints in Multiplayer Action-Shooter Games,2026,2 real-time benchmark,3,,,not checked,pdf/2610.24282_roar.pdf
+2405.15383,Generating Code World Models with Large Language Models Guided by Monte Carlo Tree Search,2024,3 code world model,3,,,not checked,pdf/2405.15383_gif-mcts-code-wm.pdf
+1811.01483,Contingency-Aware Exploration in Reinforcement Learning,2018,4 controllability,3,,,not checked,pdf/1811.01483_contingency-aware.pdf
+2512.24156,Graph-Based Exploration for ARC-AGI-3 Interactive Reasoning Tasks,2025,4 exploration without learning,3,https://github.com/dolphin-in-a-coma/arc-agi-3-just-explore,,MIT,pdf/2512.24156_graph-explore-arcagi3.pdf
+2506.07339,Real-Time Execution of Action Chunking Flow Policies,2025,5 action chunking,3,https://pi.website/research/real_time_chunking,,not checked,pdf/2506.07339_real-time-chunking.pdf
+2510.04371,Speculative Actions: A Lossless Framework for Faster Agentic Systems,2025,5 speculative actions,3,,,not checked,pdf/2510.04371_speculative-actions.pdf
+2512.17250,Accelerating Multi-modal LLM Gaming Performance via Input Prediction and Mishit Correction,2025,5 speculative actions,3,,,not checked,pdf/2512.17250_input-prediction-mishit.pdf
+2605.00347,Odysseus: Scaling VLMs to 100+ Turn Decision-Making in Games via Reinforcement Learning,2026,6 RL for VLM games,3,,,weights not found,pdf/2605.00347_odysseus.pdf
+2505.13426,G1: Bootstrapping Perception and Reasoning Abilities of Vision-Language Model via Reinforcement Learning,2025,6 RL on games,3,https://github.com/chenllliang/G1,,not checked,pdf/2505.13426_g1-vlm-gym.pdf
+2506.08011,Play to Generalize: Learning to Reason Through Game Play,2025,6 RL on games,3,,https://huggingface.co/yunfeixie/ViGaL-7B,Apache-2.0 (weights),pdf/2506.08011_vigal.pdf
+2508.14295,Pixels to Play: A Foundation Model for 3D Gameplay,2025,1 game BC model,2,,,see 2601.04575,pdf/2508.14295_pixels2play.pdf
+2503.09527,CombatVLA: An Efficient Vision-Language-Action Model for Combat Tasks in 3D Action Role-Playing Games,2025,1 game VLA,2,https://combatvla.github.io/,,weights not found on HF,pdf/2503.09527_combatvla.pdf

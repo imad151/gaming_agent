@@ -1,0 +1,12 @@
+{
+ "_comment": "A/B arm against vlm_27b.json: {\"overlays\": false}",
+ "llm": "openai",
+ "llm_url": "http://127.0.0.2:8001",
+ "llm_model": "local",
+ "actor_inflight": 2,
+ "actor_side": 768,
+ "coach_side": 896,
+ "coder_samples": 2,
+ "coach_think_tokens": 1500,
+ "overlays": false
+}

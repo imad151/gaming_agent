@@ -1,0 +1,59 @@
+{
+ "game": "off_line",
+ "agent": "/mnt/c/Users/lappy/Desktop/gaming_agent_kaggle/agents/random_agent.py",
+ "minutes": 1.0,
+ "steps": 299,
+ "status": "ok",
+ "score": 0.026888604353393086,
+ "raw_best": 21,
+ "elapsed_s": 60.0,
+ "video": "/mnt/c/Users/lappy/Desktop/gaming_agent_kaggle/experiments/official/20261220-182935_random_agent_all_1m/off_line/video/page@edb77615bab9bed2a367f56a2241b721.webm",
+ "video_start_s": -15.02,
+ "reading": {
+  "state": "terminal",
+  "value": 21,
+  "best_value": 21,
+  "best_aggregation": "max",
+  "best_sampling": "browser_animation_frame",
+  "metric_valid": true
+ },
+ "cadence_stats": {
+  "replies": 299,
+  "refused": 0,
+  "skipped": 0,
+  "replaced": 127,
+  "dropped": 0,
+  "relaunches": 0,
+  "reloads": 0,
+  "behind": 0,
+  "lag": {
+   "1": 299
+  }
+ },
+ "render_stats": {
+  "load_s": 16.0,
+  "episode_wall_s": 60.0,
+  "game_s": 60.0,
+  "speed": 0.999,
+  "wall_s": 300.0,
+  "wall_capped_s": null,
+  "input_timeouts": 0,
+  "state_s": {
+   "playing": 15.0,
+   "terminal": 43.2
+  },
+  "observer_failures": null,
+  "reader_lost": null,
+  "hangs": 0,
+  "relaunch_reasons": [],
+  "best_by_minute": [
+   21
+  ],
+  "headless": true,
+  "browser": "148.0.7778.96",
+  "gl_renderer": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2 Mesa 25.2.8-0ubuntu0.24.04.4)",
+  "webgl": "enabled",
+  "cpus": 20,
+  "load_1m": 1.9
+ }
+}

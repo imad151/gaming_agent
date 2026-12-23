@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+/build/
+/data/
+/experiments/
+/models/*
+/submission/out/
+!/third_party/games/**

@@ -1,0 +1,5 @@
+18:57:55 coin_dash: initializing (minutes=1.0)
+18:58:11 coin_dash: ready, clock running
+18:59:11 coin_dash: stopped at 60.0s, score=0.0, reading={'state': 'playing', 'value': 0, 'best_value': 0, 'best_aggregation': 'max', 'best_sampling': 'browser_animation_frame', 'metric_valid': True}
+18:59:11 coin_dash: replies {'replies': 299, 'refused': 0, 'skipped': 0, 'replaced': 140, 'dropped': 0, 'relaunches': 0, 'reloads': 0, 'behind': 0, 'lag': {'1': 299}}, pictures {'drawn': 1200, 'slow': 0, 'late': 0}
+18:59:11 coin_dash: render {'load_s': 16.4, 'episode_wall_s': 60.0, 'game_s': 60.0, 'speed': 0.999, 'wall_s': 300.0, 'wall_capped_s': None, 'input_timeouts': 0, 'state_s': {'playing': 58.4}, 'observer_failures': None, 'reader_lost': None, 'hangs': 0, 'relaunch_reasons': [], 'best_by_minute': [0], 'headless': True, 'browser': '148.0.7778.96', 'gl_renderer': 'ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2 Mesa 25.2.8-0ubuntu0.24.04.4)', 'webgl': 'enabled', 'cpus': 20, 'load_1m': 0.5}

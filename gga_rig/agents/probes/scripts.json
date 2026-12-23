@@ -1,0 +1,1677 @@
+{
+ "og_dodge_creeps": {
+  "start": [
+   [
+    "sleep",
+    2
+   ],
+   [
+    "press_key",
+    {
+     "key": "Enter"
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "ArrowUp",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowRight"
+     ]
+    }
+   ]
+  ]
+ },
+ "og_godot_platformer": {
+  "start": [
+   [
+    "sleep",
+    2
+   ],
+   [
+    "press_key",
+    {
+     "key": "ArrowRight",
+     "hold_ms": 1500
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "Escape"
+    }
+   ],
+   [
+    "sleep",
+    2
+   ],
+   [
+    "press_key",
+    {
+     "key": "Escape"
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "ArrowLeft",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowLeft"
+     ],
+     "hold": [
+      300,
+      1500
+     ]
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "ArrowUp",
+     "hold_ms": 300
+    }
+   ]
+  ]
+ },
+ "og_squash_creeps": {
+  "start": [
+   [
+    "sleep",
+    2
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "ArrowUp",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowRight",
+      "Space"
+     ]
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space"
+    }
+   ]
+  ]
+ },
+ "og_radius_raid": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 635,
+     "y": 372
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "w",
+      "a",
+      "s",
+      "d"
+     ],
+     "hold": [
+      200,
+      500
+     ]
+    }
+   ],
+   [
+    "drag",
+    {
+     "x": 300,
+     "y": 300,
+     "x2": 900,
+     "y2": 300,
+     "hold_ms": 300
+    }
+   ],
+   [
+    "drag",
+    {
+     "x": 900,
+     "y": 500,
+     "x2": 300,
+     "y2": 600,
+     "hold_ms": 300
+    }
+   ]
+  ]
+ },
+ "og_roads": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 400
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "drag",
+    {
+     "x": 640,
+     "y": 400,
+     "x2": 640,
+     "y2": 460,
+     "hold_ms": 500
+    }
+   ],
+   [
+    "drag",
+    {
+     "x": 640,
+     "y": 460,
+     "x2": 640,
+     "y2": 400,
+     "hold_ms": 500
+    }
+   ]
+  ]
+ },
+ "og_lovely_drive": {
+  "start": [
+   [
+    "sleep",
+    1
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "s",
+     "hold_ms": 3000
+    }
+   ],
+   [
+    "hold_keys",
+    {
+     "keys": [
+      "s",
+      "a"
+     ],
+     "duration_ms": 300
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "s",
+     "hold_ms": 2000
+    }
+   ],
+   [
+    "hold_keys",
+    {
+     "keys": [
+      "s",
+      "d"
+     ],
+     "duration_ms": 300
+    }
+   ]
+  ]
+ },
+ "og_terraform": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "sleep",
+    4
+   ],
+   [
+    "click",
+    {
+     "x": 636,
+     "y": 328
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "ArrowLeft",
+      "ArrowRight"
+     ],
+     "hold": [
+      60,
+      120
+     ]
+    }
+   ]
+  ]
+ },
+ "og_captain_katamov": {
+  "start": [
+   [
+    "sleep",
+    2
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 100
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "ArrowUp",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowRight",
+      "Space"
+     ],
+     "hold": [
+      80,
+      300
+     ]
+    }
+   ]
+  ]
+ },
+ "og_super_bunny": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 100
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "ArrowRight",
+     "hold_ms": 100
+    }
+   ]
+  ]
+ },
+ "og_sopwith_back": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 212,
+     "y": 360
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "a",
+     "hold_ms": 400
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "ArrowLeft",
+     "hold_ms": 150
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 500
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "b",
+     "hold_ms": 80
+    }
+   ]
+  ]
+ },
+ "og_boing_kat": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 100
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 150
+    }
+   ],
+   [
+    "sleep",
+    0.5
+   ]
+  ]
+ },
+ "og_lost_parents": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 384
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "clicks": [
+      100,
+      150,
+      1180,
+      700
+     ]
+    }
+   ]
+  ]
+ },
+ "og_unicorn_castle_td": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 88,
+     "y": 720
+    }
+   ],
+   [
+    "click",
+    {
+     "x": 100,
+     "y": 60
+    }
+   ],
+   [
+    "click",
+    {
+     "x": 200,
+     "y": 60
+    }
+   ],
+   [
+    "click",
+    {
+     "x": 160,
+     "y": 60
+    }
+   ],
+   [
+    "click",
+    {
+     "x": 888,
+     "y": 720
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "clicks": [
+      50,
+      50,
+      1230,
+      750
+     ]
+    }
+   ]
+  ]
+ },
+ "og_bridge_the_gap": {
+  "start": [
+   [
+    "sleep",
+    1
+   ]
+  ],
+  "loop": [
+   [
+    "drag",
+    {
+     "x": 640,
+     "y": 400,
+     "x2": 640,
+     "y2": 400,
+     "hold_ms": 650
+    }
+   ],
+   [
+    "sleep",
+    3
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 400
+    }
+   ],
+   [
+    "sleep",
+    1
+   ],
+   [
+    "drag",
+    {
+     "x": 640,
+     "y": 400,
+     "x2": 640,
+     "y2": 400,
+     "hold_ms": 800
+    }
+   ],
+   [
+    "sleep",
+    3
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 400
+    }
+   ],
+   [
+    "sleep",
+    1
+   ],
+   [
+    "drag",
+    {
+     "x": 640,
+     "y": 400,
+     "x2": 640,
+     "y2": 400,
+     "hold_ms": 950
+    }
+   ],
+   [
+    "sleep",
+    3
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 400
+    }
+   ],
+   [
+    "sleep",
+    1
+   ],
+   [
+    "drag",
+    {
+     "x": 640,
+     "y": 400,
+     "x2": 640,
+     "y2": 400,
+     "hold_ms": 500
+    }
+   ],
+   [
+    "sleep",
+    3
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 400
+    }
+   ],
+   [
+    "sleep",
+    1
+   ]
+  ]
+ },
+ "og_refuel_factory": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 100
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "Enter",
+     "hold_ms": 100
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "ArrowUp",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowRight"
+     ],
+     "hold": [
+      200,
+      700
+     ]
+    }
+   ]
+  ]
+ },
+ "og_gravity_golf": {
+  "start": [
+   [
+    "sleep",
+    2
+   ]
+  ],
+  "loop": [
+   [
+    "drag",
+    {
+     "x": 640,
+     "y": 400,
+     "x2": 800,
+     "y2": 300,
+     "hold_ms": 600
+    }
+   ],
+   [
+    "sleep",
+    3
+   ]
+  ]
+ },
+ "og_petty_kingdoms": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 320
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "clicks": [
+      100,
+      50,
+      1200,
+      780
+     ]
+    }
+   ]
+  ]
+ },
+ "og_deserter": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 400
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 700
+    }
+   ],
+   [
+    "click",
+    {
+     "x": 700,
+     "y": 100
+    }
+   ],
+   [
+    "click",
+    {
+     "x": 500,
+     "y": 100
+    }
+   ]
+  ]
+ },
+ "og_super_section": {
+  "start": [
+   [
+    "sleep",
+    3
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 100
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "a",
+      "d"
+     ],
+     "hold": [
+      100,
+      400
+     ]
+    }
+   ]
+  ]
+ },
+ "og_shapeblocks": {
+  "start": [
+   [
+    "sleep",
+    1
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "clicks": [
+      100,
+      100,
+      1180,
+      700
+     ],
+     "drag": true
+    }
+   ]
+  ]
+ },
+ "og_starship_toggle": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 100
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "ArrowUp",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowRight",
+      "Space",
+      "z",
+      "x"
+     ],
+     "hold": [
+      100,
+      400
+     ]
+    }
+   ]
+  ]
+ },
+ "og_death_rider": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 100
+    }
+   ],
+   [
+    "sleep",
+    1
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 100
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 300
+    }
+   ],
+   [
+    "sleep",
+    0.4
+   ]
+  ]
+ },
+ "og_dr1ll3r": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 100
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "ArrowLeft",
+      "ArrowRight"
+     ],
+     "hold": [
+      80,
+      300
+     ]
+    }
+   ]
+  ]
+ },
+ "og_jetout": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 100
+    }
+   ],
+   [
+    "sleep",
+    1
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 100
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 350
+    }
+   ],
+   [
+    "sleep",
+    0.4
+   ]
+  ]
+ },
+ "og_elematter": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 400
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "clicks": [
+      230,
+      60,
+      1060,
+      730
+     ]
+    }
+   ]
+  ]
+ },
+ "og_exo": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 400
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "click",
+    {
+     "x": 1255,
+     "y": 30
+    }
+   ],
+   [
+    "sleep",
+    2
+   ],
+   [
+    "click",
+    {
+     "x": 400,
+     "y": 300
+    }
+   ]
+  ]
+ },
+ "og_number_knight": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 476
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "clicks": [
+      300,
+      500,
+      1000,
+      780
+     ]
+    }
+   ]
+  ]
+ },
+ "og_digger": {
+  "start": [
+   [
+    "sleep",
+    1
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowRight",
+      "ArrowUp"
+     ],
+     "hold": [
+      200,
+      600
+     ]
+    }
+   ]
+  ]
+ },
+ "og_snake_invaders": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 300,
+     "y": 223
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "move",
+    {
+     "x": 300,
+     "y": 300
+    }
+   ],
+   [
+    "sleep",
+    0.5
+   ],
+   [
+    "move",
+    {
+     "x": 700,
+     "y": 250
+    }
+   ],
+   [
+    "sleep",
+    0.5
+   ],
+   [
+    "move",
+    {
+     "x": 900,
+     "y": 450
+    }
+   ],
+   [
+    "sleep",
+    0.5
+   ]
+  ]
+ },
+ "og_onoff": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "press_key",
+    {
+     "key": "Enter",
+     "hold_ms": 100
+    }
+   ],
+   [
+    "sleep",
+    1
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "ArrowRight",
+     "hold_ms": 300
+    }
+   ],
+   [
+    "hold_keys",
+    {
+     "keys": [
+      "ArrowRight",
+      "ArrowUp"
+     ],
+     "duration_ms": 500
+    }
+   ]
+  ]
+ },
+ "og_putt": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 628
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "drag",
+    {
+     "x": 640,
+     "y": 400,
+     "x2": 640,
+     "y2": 550,
+     "hold_ms": 300
+    }
+   ],
+   [
+    "sleep",
+    2
+   ]
+  ]
+ },
+ "og_tiny_yurts": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 144,
+     "y": 312
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "sleep",
+    1
+   ]
+  ]
+ },
+ "og_packabunchas": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 360,
+     "y": 500
+    }
+   ],
+   [
+    "sleep",
+    1
+   ]
+  ],
+  "loop": [
+   [
+    "click",
+    {
+     "x": 360,
+     "y": 700
+    }
+   ],
+   [
+    "sleep",
+    1
+   ]
+  ]
+ },
+ "og_templars_stand": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 360,
+     "y": 680
+    }
+   ],
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 360,
+     "y": 500
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "ArrowUp",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowRight"
+     ],
+     "hold": [
+      80,
+      100
+     ]
+    }
+   ],
+   [
+    "sleep",
+    0.8
+   ]
+  ]
+ },
+ "og_13_steps": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "press_key",
+    {
+     "key": "ArrowDown",
+     "hold_ms": 100
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "Enter",
+     "hold_ms": 100
+    }
+   ],
+   [
+    "sleep",
+    0.5
+   ],
+   [
+    "press_key",
+    {
+     "key": "Enter",
+     "hold_ms": 100
+    }
+   ],
+   [
+    "sleep",
+    0.5
+   ],
+   [
+    "press_key",
+    {
+     "key": "Enter",
+     "hold_ms": 100
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "ArrowUp",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowRight"
+     ],
+     "hold": [
+      80,
+      100
+     ]
+    }
+   ]
+  ]
+ },
+ "og_whiskers": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 400
+    }
+   ],
+   [
+    "sleep",
+    2
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "w",
+     "hold_ms": 1500
+    }
+   ],
+   [
+    "rand",
+    {
+     "keys": [
+      "a",
+      "d"
+     ],
+     "hold": [
+      200,
+      500
+     ]
+    }
+   ],
+   [
+    "hold_keys",
+    {
+     "keys": [
+      "w",
+      "Space"
+     ],
+     "duration_ms": 400
+    }
+   ]
+  ]
+ },
+ "og_castle_wars": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 548
+    }
+   ],
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 548
+    }
+   ],
+   [
+    "sleep",
+    1
+   ]
+  ],
+  "loop": [
+   [
+    "click",
+    {
+     "x": 420,
+     "y": 520
+    }
+   ],
+   [
+    "click",
+    {
+     "x": 650,
+     "y": 400,
+     "button": "right"
+    }
+   ]
+  ]
+ },
+ "og_dewdrop_farm": {
+  "start": [
+   [
+    "sleep",
+    1
+   ]
+  ],
+  "loop": [
+   [
+    "click",
+    {
+     "x": 500,
+     "y": 300
+    }
+   ]
+  ]
+ },
+ "og_wandering_wraith": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 540
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "ArrowRight",
+     "hold_ms": 800
+    }
+   ],
+   [
+    "hold_keys",
+    {
+     "keys": [
+      "ArrowRight",
+      "ArrowUp"
+     ],
+     "duration_ms": 500
+    }
+   ]
+  ]
+ },
+ "og_2048": {
+  "start": [
+   [
+    "sleep",
+    1
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "ArrowLeft",
+     "hold_ms": 100
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "ArrowDown",
+     "hold_ms": 100
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "ArrowLeft",
+     "hold_ms": 100
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "ArrowRight",
+     "hold_ms": 100
+    }
+   ]
+  ]
+ },
+ "og_hexgl": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 480,
+     "y": 387
+    }
+   ],
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 480,
+     "y": 300
+    }
+   ],
+   [
+    "sleep",
+    5
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "ArrowUp",
+     "hold_ms": 3000
+    }
+   ]
+  ]
+ },
+ "og_gem_match": {
+  "start": [
+   [
+    "sleep",
+    1
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "clicks": [
+      300,
+      100,
+      980,
+      650
+     ]
+    }
+   ]
+  ]
+ },
+ "og_blast_platformer": {
+  "start": [
+   [
+    "sleep",
+    1
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "ArrowRight",
+     "hold_ms": 600
+    }
+   ],
+   [
+    "hold_keys",
+    {
+     "keys": [
+      "ArrowRight",
+      "ArrowUp"
+     ],
+     "duration_ms": 400
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "z",
+     "hold_ms": 500
+    }
+   ]
+  ]
+ },
+ "og_vector_rocks": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 100
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "press_key",
+    {
+     "key": "ArrowLeft",
+     "hold_ms": 150
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 80
+    }
+   ],
+   [
+    "press_key",
+    {
+     "key": "Space",
+     "hold_ms": 80
+    }
+   ]
+  ]
+ },
+ "og_rainbow_lanes": {
+  "start": [
+   [
+    "sleep",
+    1
+   ],
+   [
+    "click",
+    {
+     "x": 640,
+     "y": 536
+    }
+   ]
+  ],
+  "loop": [
+   [
+    "rand",
+    {
+     "keys": [
+      "ArrowLeft",
+      "ArrowRight"
+     ],
+     "hold": [
+      60,
+      100
+     ]
+    }
+   ],
+   [
+    "sleep",
+    0.6
+   ]
+  ]
+ }
+}

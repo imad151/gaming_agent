@@ -1,0 +1,55 @@
+{
+  "comment": "Our own / third-party games. Edit freely; see src/ggalab/thirdparty/registry.py for the fields.",
+  "games": {
+    "coin_dash": {
+      "title": "Coin Dash",
+      "kind": "browser",
+      "description": "Collect yellow coins while dodging red squares that bounce around. Score is coins collected in the current run.",
+      "controls": "Press Space (or click) to start and to restart after dying. Arrow keys or WASD move.",
+      "genre": "Arcade",
+      "entry": "index.html",
+      "viewport": [
+        800,
+        600
+      ],
+      "minutes": 10,
+      "scoring": {
+        "metric": "score",
+        "direction": "maximize",
+        "reference": 40.0
+      },
+      "score": {
+        "source": "js",
+        "expr": "globalThis.__ggaScore"
+      },
+      "license": "MIT",
+      "notes": "engine: unknown"
+    },
+    "tk_catch": {
+      "title": "Tk Catch",
+      "kind": "native",
+      "description": "Catch falling green balls with the blue paddle. Score is balls caught.",
+      "controls": "Press Space or click to start. Left/Right arrow keys move the paddle.",
+      "genre": "Arcade",
+      "exec": {
+        "linux": "run.sh"
+      },
+      "viewport": [
+        640,
+        480
+      ],
+      "minutes": 10,
+      "scoring": {
+        "metric": "score",
+        "direction": "maximize",
+        "reference": 60.0
+      },
+      "score": {
+        "source": "stdout",
+        "regex": "GGA_SCORE[=:]\\s*(-?\\d+(?:\\.\\d+)?)"
+      },
+      "license": "MIT",
+      "notes": "engine: unknown"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+18:29:36 asteroid_capitalist: initializing (minutes=1.0)
+18:29:54 asteroid_capitalist: ready, clock running
+18:30:57 asteroid_capitalist: stopped at 60.0s, score=0.024305555555555556, reading={'state': 'playing', 'value': 140, 'best_value': 140, 'best_aggregation': 'max', 'best_sampling': 'browser_animation_frame', 'metric_valid': True}
+18:30:57 asteroid_capitalist: replies {'replies': 299, 'refused': 0, 'skipped': 0, 'replaced': 149, 'dropped': 0, 'relaunches': 0, 'reloads': 0, 'behind': 0, 'lag': {'1': 299}}, pictures {'drawn': 1200, 'slow': 0, 'late': 0}
+18:30:57 asteroid_capitalist: render {'load_s': 17.9, 'episode_wall_s': 62.1, 'game_s': 60.0, 'speed': 0.967, 'wall_s': 300.0, 'wall_capped_s': None, 'input_timeouts': 0, 'state_s': {'menu': 7.8, 'playing': 50.6}, 'observer_failures': None, 'reader_lost': None, 'hangs': 0, 'relaunch_reasons': [], 'best_by_minute': [140], 'headless': True, 'browser': '148.0.7778.96', 'gl_renderer': 'ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2 Mesa 25.2.8-0ubuntu0.24.04.4)', 'webgl': 'enabled', 'cpus': 20, 'load_1m': 1.5}

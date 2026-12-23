@@ -1,0 +1,1368 @@
+{
+ "comment": "Open-licensed HTML5 games. See docs/GAMES_OPEN.md.",
+ "games": {
+  "og_dodge_creeps": {
+   "title": "Dodge the Creeps",
+   "kind": "browser",
+   "genre": "Arcade",
+   "description": "Move the character around the screen and avoid the creatures that fly in from every side for as long as possible. Score is the number of whole seconds survived in a run, shown at the top.",
+   "controls": "Click Start or press Enter to begin, and again after a game over (the button comes back after a few seconds). Arrow keys or WASD move.",
+   "entry": "index.html",
+   "viewport": [
+    480,
+    720
+   ],
+   "scoring": {
+    "metric": "seconds",
+    "direction": "maximize",
+    "reference": 60
+   },
+   "score": {
+    "source": "js",
+    "expr": "window.__ggaScore"
+   },
+   "license": "MIT (art/fonts: CC0, CC-BY 3.0 music, OFL; see README.upstream.md)",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/tree/master/2d/dodge_the_creeps",
+   "notes": "Reference is estimated. Official web export of the Godot demo; patch: one GDScript file in index.pck replaced by the same upstream source plus JavaScriptBridge.eval lines that publish the score. Verified: a,b,c. Frames showed 1, 3 and 4 while the reader gave the same values. Harness check: score rose to 3.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "avoid",
+    "godot_wasm"
+   ]
+  },
+  "og_godot_platformer": {
+   "title": "Autumn Coin Platformer",
+   "kind": "browser",
+   "genre": "Platformer",
+   "description": "Run, jump and double jump through a level of floating platforms and collect its coins; red walkers can be shot. Score is the number of coins collected (29 in the level).",
+   "controls": "The game starts at once. A/D or the left/right arrows run; W or the up arrow jumps, again in the air for a double jump; Space or Z shoots. Esc pauses and shows the coin count.",
+   "entry": "index.html",
+   "viewport": [
+    1600,
+    960
+   ],
+   "scoring": {
+    "metric": "coins",
+    "direction": "maximize",
+    "reference": 29
+   },
+   "score": {
+    "source": "js",
+    "expr": "window.__ggaScore"
+   },
+   "license": "MIT (art/fonts: CC0, CC-BY 3.0 music, OFL; see README.upstream.md)",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/tree/master/2d/platformer",
+   "notes": "Reference is estimated. Official web export of the Godot demo; patch: one GDScript file in index.pck replaced by the same upstream source plus JavaScriptBridge.eval lines that publish the score. Loads the engine files from ../og_dodge_creeps/ (keep both folders). Verified: a,b,c. Pause menu showed 5 coins at t=6 s while the reader gave 5. Harness check: score rose to 9.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "platformer",
+    "godot_wasm"
+   ]
+  },
+  "og_squash_creeps": {
+   "title": "Squash the Creeps",
+   "kind": "browser",
+   "genre": "Action",
+   "description": "Hop around a 3D arena and jump onto the creatures that wander through it; touching one from the side ends the run. Score is the number of creatures squashed in a run, shown at the top left.",
+   "controls": "The game starts at once. Arrow keys or WASD move, Space jumps. After being hit press Space or Enter to retry.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    720
+   ],
+   "scoring": {
+    "metric": "creatures",
+    "direction": "maximize",
+    "reference": 50
+   },
+   "score": {
+    "source": "js",
+    "expr": "window.__ggaScore"
+   },
+   "license": "MIT (art/fonts: CC0, CC-BY 3.0 music, OFL; see README.upstream.md)",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/tree/master/3d/squash_the_creeps",
+   "notes": "Reference is estimated. Official web export of the Godot demo; patch: one GDScript file in index.pck replaced by the same upstream source plus JavaScriptBridge.eval lines that publish the score. Loads the engine files from ../og_dodge_creeps/ (keep both folders). Verified: a,b,c. Label showed Score: 1 at t=20 s while the reader gave 1; Space restarted a run. Harness check: score rose to 1.",
+   "split": "holdout",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "3d",
+    "godot_wasm"
+   ]
+  },
+  "og_radius_raid": {
+   "title": "Radius Raid",
+   "kind": "browser",
+   "genre": "Action",
+   "description": "Fly a small ship around a closed space arena, shooting waves of enemies while avoiding contact and grabbing power-ups. Score is the points shown at the top right for enemies destroyed in the current run; maximize it.",
+   "controls": "Click PLAY on the menu to start. WASD or arrow keys move, the mouse aims, and holding the left button fires continuously. P pauses. After game over click PLAY AGAIN.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 3000
+   },
+   "score": {
+    "source": "js",
+    "expr": "$.score",
+    "state_expr": "$.state==='play'?'playing':$.state==='gameover'?'terminal':'menu'"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/radius-raid",
+   "notes": "Reference is estimated. Harness check: score rose to 50.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "both",
+    "shooter",
+    "canvas2d"
+   ]
+  },
+  "og_roads": {
+   "title": "Where We're Going, We Do Need Roads",
+   "kind": "browser",
+   "genre": "Racing",
+   "description": "Keep a self-driving car rolling by drawing the road in front of it, avoiding hazards. Score is the distance in metres shown on screen for the current run.",
+   "controls": "Click NEW GAME to start. Press and hold the mouse button and drag up and down to shape the road ahead of the car. There is no keyboard control.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "metres",
+    "direction": "maximize",
+    "reference": 3000
+   },
+   "score": {
+    "source": "js",
+    "expr": "Math.floor(distance)"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/where-were-going-we-do-need-roads",
+   "notes": "Reference is estimated. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "mouse",
+    "racing",
+    "canvas2d"
+   ]
+  },
+  "og_lovely_drive": {
+   "title": "It's a Lovely Day for a Drive",
+   "kind": "browser",
+   "genre": "Racing",
+   "description": "Drive a car stuck in reverse down an endless desert highway, dodging what is on the road. Score is the distance travelled, in game units.",
+   "controls": "Hold S or the down arrow for throttle; A/left arrow and D/right arrow steer.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "distance",
+    "direction": "maximize",
+    "reference": 1500
+   },
+   "score": {
+    "source": "js",
+    "expr": "Math.floor(score)"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/its-a-lovely-day-for-a-drive",
+   "notes": "Reference is estimated. Harness check: score rose to 1.",
+   "split": "dev",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "racing",
+    "webgl"
+   ]
+  },
+  "og_terraform": {
+   "title": "Terraform",
+   "kind": "browser",
+   "genre": "Puzzle",
+   "description": "Rotate a barren planet so that falling water, earth, air and fire land on the right tiles and make it habitable, in time with the music. Score is the best habitability percentage reached (0-100).",
+   "controls": "Click Easy, Medium or Hard; a short intro follows. Elements fall by themselves; press the Left and Right arrow keys to rotate the planet.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "habitability_percent",
+    "direction": "maximize",
+    "reference": 100
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof __ourHab==='function'?Number(__ourHab())||0:0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/terraform",
+   "notes": "Reference is estimated. Patch: getter for the minified habitability variable. Harness check: score rose to 3.",
+   "split": "holdout",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "rhythm",
+    "puzzle",
+    "canvas2d"
+   ]
+  },
+  "og_captain_katamov": {
+   "title": "Captain Katamov",
+   "kind": "browser",
+   "genre": "Strategy",
+   "description": "Patrol a computer network and cut infected users off before a virus spreads to everyone. Score is the points shown in the status bar.",
+   "controls": "Wait a second on the title screen, then press any key; any key also continues between levels. Arrow keys change direction, Space drops a bomb, Enter teleports back to the server.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 15000
+   },
+   "score": {
+    "source": "js",
+    "expr": "(m=>m?parseInt(m[1],10):0)(/Score: (\\d+)/.exec((document.getElementById('scb')||{}).textContent||''))"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/captain-katamov",
+   "notes": "Reference is estimated. Harness check: score rose to 1300.",
+   "split": "dev",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "strategy",
+    "dom"
+   ]
+  },
+  "og_super_bunny": {
+   "title": "Super Bunny Strikes Back",
+   "kind": "browser",
+   "genre": "Platformer",
+   "description": "Hop through forests and meadows to rescue Bunny, zapping enemies and eating power-ups. Score is the bonus points shown on screen.",
+   "controls": "Press Space or Enter (or click) to start. Left/right arrows or A/D first turn the hero, then hop one step that way. P or Esc pauses.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 3000
+   },
+   "score": {
+    "source": "js",
+    "expr": "Number(score)||0"
+   },
+   "license": "BSD-2-Clause",
+   "source_url": "https://github.com/js13kGames/super-bunny-strikes-back",
+   "notes": "Reference is estimated. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "platformer",
+    "canvas2d"
+   ]
+  },
+  "og_sopwith_back": {
+   "title": "Sopwith Back",
+   "kind": "browser",
+   "genre": "Action",
+   "description": "Fly a biplane over a side-view battlefield, shooting and bombing enemy buildings and planes without crashing. Score is the points earned by your plane.",
+   "controls": "Click a mode on the title page (CADET is the easy one). Left/right arrows rotate the plane, Down flips it over, A or X speeds up, Z slows down, Space fires, B drops a bomb. Land near your base to refuel.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 3000
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof _pp==='undefined'||!_pp?0:Number(_pp.score)||0"
+   },
+   "license": "Unlicense",
+   "source_url": "https://github.com/js13kGames/sopwith-back",
+   "notes": "Reference is estimated. Harness check: score rose to 1400.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "shooter",
+    "flight",
+    "canvas2d"
+   ]
+  },
+  "og_boing_kat": {
+   "title": "Boing Kat",
+   "kind": "browser",
+   "genre": "Platformer",
+   "description": "A small black cat runs to the right through tile levels full of spikes. Score is the number shown on screen: points plus distance covered.",
+   "controls": "Press Space to start. The cat runs by itself; Space makes it jump, starts the next level and restarts after Game Over.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 600
+   },
+   "score": {
+    "source": "js",
+    "expr": "globalThis.__ggaScore ?? 0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/boing-kat",
+   "notes": "Reference is estimated. Patch: the score line also publishes the score. Harness check: score rose to 20.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "platformer",
+    "one_button",
+    "canvas2d"
+   ]
+  },
+  "og_lost_parents": {
+   "title": "I've Lost My Parents",
+   "kind": "browser",
+   "genre": "Puzzle",
+   "description": "Read the description of a lost parent, then find that person on a crowded beach. Score is the number of parents found in a three-minute round.",
+   "controls": "Click the Let's start! button. Click the person who matches the text at the top; click Skip if stuck. Mouse only.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "parents_found",
+    "direction": "maximize",
+    "reference": 25
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof __ourPts==='function'?__ourPts():0"
+   },
+   "license": "Apache-2.0",
+   "source_url": "https://github.com/js13kGames/ive-lost-my-parents",
+   "notes": "Reference is estimated. Patch: getter for the round counter. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "mouse",
+    "visual_search",
+    "puzzle",
+    "svg"
+   ]
+  },
+  "og_unicorn_castle_td": {
+   "title": "Unicorn Castle Defense",
+   "kind": "browser",
+   "genre": "Strategy",
+   "description": "Build unicorn towers along a generated path and stop endless waves of invaders before they reach the castle. Score is the total reward money earned from defeated enemies.",
+   "controls": "Mouse: pick a tower type, click a tile to build it, and click the wave button to send the next wave. Click a tower to upgrade it.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "reward_money",
+    "direction": "maximize",
+    "reference": 3000
+   },
+   "score": {
+    "source": "js",
+    "expr": "Number(window.__ourEarned)||0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/unicorn-castle-defense",
+   "notes": "Reference is estimated. Patch: running total of enemy rewards. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "mouse",
+    "tower_defense",
+    "strategy",
+    "canvas2d"
+   ]
+  },
+  "og_bridge_the_gap": {
+   "title": "Bridge the Gap",
+   "kind": "browser",
+   "genre": "Arcade",
+   "description": "Grow a bridge exactly long enough to reach the next building, then cross it. Each crossing scores 1, with a bonus for landing on the middle of a building; a bridge that is too short or too long ends the run. Score is the number shown on screen.",
+   "controls": "Hold the left mouse button to grow the bridge and release to drop it. After a fall, use the restart button.",
+   "entry": "dist/index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "crossings",
+    "direction": "maximize",
+    "reference": 30
+   },
+   "score": {
+    "source": "js",
+    "expr": "parseInt((document.getElementsByClassName('game-score')[0]||{}).innerHTML,10)||0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/bridge-the-gap",
+   "notes": "Reference is estimated. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "holdout",
+   "tags": [
+    "real_time",
+    "mouse",
+    "timing",
+    "dom"
+   ]
+  },
+  "og_refuel_factory": {
+   "title": "Refuel the Factory",
+   "kind": "browser",
+   "genre": "Action",
+   "description": "Fly a spaceship, pick up green orbs and carry them back to the factory while dodging falling asteroids. Score is the orbs delivered, shown at the top; reaching 20 wins and starts over.",
+   "controls": "Arrow keys fly the ship. The game starts at once.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "orbs",
+    "direction": "maximize",
+    "reference": 20
+   },
+   "score": {
+    "source": "js",
+    "expr": "Number(score)||0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/refuel-the-factory",
+   "notes": "Reference is estimated. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "collect",
+    "canvas2d"
+   ]
+  },
+  "og_rainbow_lanes": {
+   "title": "Rainbow Lane Runner",
+   "kind": "browser",
+   "genre": "Racing",
+   "description": "Race down a three-lane rainbow road and switch lanes to catch unicorns; golden ones and combos are worth more. Score is the points shown on screen.",
+   "controls": "Click PLAY NOW to start. A/D or the left/right arrows change lane; 1, 2 and 3 jump to a lane. Click the restart button after game over.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 30000
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof __ourScore==='function'?Number(__ourScore())||0:0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/rainbow-dash",
+   "notes": "Reference is estimated. Patch: getter for the score local. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "racing",
+    "lanes",
+    "canvas2d"
+   ]
+  },
+  "og_gravity_golf": {
+   "title": "Gravity Golf",
+   "kind": "browser",
+   "genre": "Sports",
+   "description": "Shoot a ball between planets so that their gravity carries it to the red marker. Each solved level adds a planet. Score is the number of levels solved.",
+   "controls": "When the ball is at rest, press the mouse button, aim, and release to shoot.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "levels",
+    "direction": "maximize",
+    "reference": 10
+   },
+   "score": {
+    "source": "js",
+    "expr": "Math.max(0,Number(game.planetCount)-2)||0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/gravity-golf",
+   "notes": "Reference is estimated. Score defined from state: planetCount - 2. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "dev",
+   "tags": [
+    "turn_based",
+    "mouse",
+    "physics",
+    "golf",
+    "canvas2d"
+   ]
+  },
+  "og_petty_kingdoms": {
+   "title": "Petty Kingdoms",
+   "kind": "browser",
+   "genre": "Strategy",
+   "description": "Rule one of four kingdoms on a generated map: recruit armies and conquer neighbouring regions, turn by turn, against computer opponents. Score is the largest number of regions you own at once.",
+   "controls": "Click Start game. Click one of your regions to select it, use Recruit to buy army, click Send army and then a target region to move or attack, and click End turn. Click Close on battle reports.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "regions",
+    "direction": "maximize",
+    "reference": 20,
+    "floor": 1
+   },
+   "score": {
+    "source": "js",
+    "expr": "document.querySelectorAll('#map path.region[data-player=\"1\"]').length"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/petty-kingdoms",
+   "notes": "Reference is estimated. Score defined from state: regions owned. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "turn_based",
+    "mouse",
+    "strategy",
+    "dom_svg"
+   ]
+  },
+  "og_super_section": {
+   "title": "Super Section",
+   "kind": "browser",
+   "genre": "Action",
+   "description": "Fly down a tube and rotate to slip through the gaps of closing arcs. Points build up faster for every arc passed, and buy upgrades between runs. Score is the total points earned.",
+   "controls": "When the title says PRESS SPACE TO PLAY, press Space. A turns clockwise and D counter-clockwise. After game over Backspace opens the upgrades and Space restarts.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 20000
+   },
+   "score": {
+    "source": "js",
+    "expr": "Math.floor(Number(window.__ourEarned)||0)"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/super-section",
+   "notes": "Reference is estimated. Patch: running total of points earned. Harness check: score rose to 416.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "reflex",
+    "tube",
+    "canvas2d"
+   ]
+  },
+  "og_shapeblocks": {
+   "title": "ShapeBlocks",
+   "kind": "browser",
+   "genre": "Puzzle",
+   "description": "Drag each coloured shape onto the hole with the same outline before the time runs out. Score is the points shown on screen.",
+   "controls": "Press the left mouse button on a shape, drag it onto the matching hole and release. Mouse only.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 1000
+   },
+   "score": {
+    "source": "js",
+    "expr": "parseInt((document.getElementById('score')||{}).textContent,10)||0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/shapeblocks",
+   "notes": "Reference is estimated. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "holdout",
+   "tags": [
+    "real_time",
+    "mouse",
+    "drag",
+    "puzzle",
+    "dom"
+   ]
+  },
+  "og_starship_toggle": {
+   "title": "Starship Toggle",
+   "kind": "browser",
+   "genre": "Action",
+   "description": "A vertical shooter in which you switch ship systems on and off while blasting bugs. Score is the number shown on screen: it rises every moment you stay alive and by 100 for each kill.",
+   "controls": "Space starts. Arrow keys move; the start screen lists the keys that toggle and fire the ship systems.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 20000
+   },
+   "score": {
+    "source": "js",
+    "expr": "window.__ourST?Number(__ourST.score)||0:0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/starship-toggle",
+   "notes": "Reference is estimated. Patch: game instance exposed. Harness check: score rose to 1032.",
+   "split": "dev",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "shooter",
+    "canvas2d"
+   ]
+  },
+  "og_death_rider": {
+   "title": "Death Rider",
+   "kind": "browser",
+   "genre": "Action",
+   "description": "Death rides a flying skull through a cemetery, shooting bats and tombstones to collect souls and steering clear of the crosses. Score is the number of souls collected in a run, shown at the top left.",
+   "controls": "Press Space or click to start and to restart after dying. Hold Space or the left mouse button to rise and fire; release to sink.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "souls",
+    "direction": "maximize",
+    "reference": 60
+   },
+   "score": {
+    "source": "js",
+    "expr": "window.__ggaG?__ggaG.score:0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/death-rider",
+   "notes": "Reference is estimated. Submitted js13k build; the packed script was replaced by its own decoded source so that the score is readable. Harness check: score rose to 1.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "both",
+    "one_button",
+    "runner",
+    "canvas2d"
+   ]
+  },
+  "og_dr1ll3r": {
+   "title": "DR1LL3R",
+   "kind": "browser",
+   "genre": "Action",
+   "description": "A unicorn drills downwards horn-first: line the horn up with glowing cores, avoid the red spikes, and chain hits for a multiplier. A missed core resets the chain. Score is the points shown at the top left in the current run.",
+   "controls": "Press any key or click to start and to restart after a crash. Left/right arrows or A/D steer; moving the mouse also steers. M mutes.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 15000
+   },
+   "score": {
+    "source": "js",
+    "expr": "window.__ggaG?Math.floor(__ggaG.score):0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/dr1ll3r",
+   "notes": "Reference is estimated. Submitted js13k build. Patch: state object exposed when a run starts. Harness check: score rose to 331.",
+   "split": "dev",
+   "tags": [
+    "real_time",
+    "both",
+    "reflex",
+    "canvas2d"
+   ]
+  },
+  "og_jetout": {
+   "title": "JETOUT",
+   "kind": "browser",
+   "genre": "Racing",
+   "description": "Ride a jet-powered unicorn through themed stages before the 60-second stage timer runs out, dodging whatever blocks the way. Score is the metres covered, shown at the top right.",
+   "controls": "Click or press any key to start. Hold the mouse button or a key to fire the jet and rise; let go to come down.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "metres",
+    "direction": "maximize",
+    "reference": 4000
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof bM==='number'?bM:0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/jetout",
+   "notes": "Reference is estimated. Submitted js13k build; the packed script was replaced by its own decoded source so that the score is readable. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "both",
+    "one_button",
+    "runner",
+    "canvas2d"
+   ]
+  },
+  "og_elematter": {
+   "title": "Elematter",
+   "kind": "browser",
+   "genre": "Strategy",
+   "description": "Tower defence on a maze-like map: build and upgrade earth, water, air and fire towers beside the path so that no wave gets through. Score is the number of waves sent and reached in the current map.",
+   "controls": "Mouse: click a map to start. Click an open tile beside the path and choose a tower, click a tower to upgrade or sell it, and click Play or Send in the top bar to start the next wave.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "wave",
+    "direction": "maximize",
+    "reference": 20
+   },
+   "score": {
+    "source": "js",
+    "expr": "window.__ggaG?Number(__ggaG.wave)||0:0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/elematter",
+   "notes": "Reference is estimated. Upstream build/index.html. Patch: play state exposed. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "dev",
+   "tags": [
+    "real_time",
+    "mouse",
+    "tower_defense",
+    "strategy",
+    "dom"
+   ]
+  },
+  "og_exo": {
+   "title": "Exo",
+   "kind": "browser",
+   "genre": "Strategy",
+   "description": "Command a base on a small planet: mine minerals, make energy and build satellites and turrets in orbit to hold off waves of enemies. Score is the number of waves survived, shown at the top.",
+   "controls": "Click to play. Mouse: pick a structure in the bottom bar (or press 1-7) and click near a planet to place it; drag to move the view and scroll to zoom. The arrow at the top right calls the next wave early.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "waves",
+    "direction": "maximize",
+    "reference": 10
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof ub!=='undefined'&&ub?Number(ub.wa)||0:0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/exo",
+   "notes": "Reference is estimated. Submitted js13k build. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "holdout",
+   "tags": [
+    "real_time",
+    "both",
+    "strategy",
+    "canvas2d"
+   ]
+  },
+  "og_number_knight": {
+   "title": "Number Knight",
+   "kind": "browser",
+   "genre": "Puzzle",
+   "description": "A knight conquers towers floor by floor. He beats an enemy only if his number is higher, then adds its number to his own; potions and elements change the sums, so the order matters. Score is the number of levels completed.",
+   "controls": "Click PLAY WITHOUT SOUND, then click a floor to send the knight there. After a win or a loss click the button in the dialog.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "levels",
+    "direction": "maximize",
+    "reference": 20
+   },
+   "score": {
+    "source": "js",
+    "expr": "(k=>k?Number(localStorage.getItem(k))||0:0)(Object.keys(localStorage).find(k=>/last-level/.test(k)))"
+   },
+   "license": "Apache-2.0",
+   "source_url": "https://github.com/js13kGames/number-knight",
+   "notes": "Reference is estimated. Submitted js13k build. Score read from the saved last level. Harness check: score rose to 1.",
+   "split": "train",
+   "tags": [
+    "turn_based",
+    "mouse",
+    "puzzle",
+    "logic",
+    "dom"
+   ]
+  },
+  "og_snake_invaders": {
+   "title": "Flight of the Snake",
+   "kind": "browser",
+   "genre": "Action",
+   "description": "Fly a long space snake that shoots at waves of invaders while its body absorbs hits and grows back. Score is the points shown at the bottom right of the current stage.",
+   "controls": "Click a stage (In Medias Res is open at first) to start. The snake follows the mouse pointer and fires by itself; hold the mouse button for the shield. Click Restart after losing.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 8000
+   },
+   "score": {
+    "source": "js",
+    "expr": "window.__ggaG?Number(__ggaG.score)||0:0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/snake-vs-invaders",
+   "notes": "Reference is estimated. Submitted js13k build. Patch: game instance exposed. Harness check: score rose to 200.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "mouse",
+    "shooter",
+    "canvas2d"
+   ]
+  },
+  "og_onoff": {
+   "title": "ONOFF",
+   "kind": "browser",
+   "genre": "Platformer",
+   "description": "Guide a small figure to the star in each of 25 hand-made levels, switching the world between ON and OFF to make platforms and spikes appear or vanish. Score is the number of stars (levels) completed.",
+   "controls": "Press Enter to start. Left/right arrows run, the up arrow jumps, and Space switches between ON and OFF.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "levels",
+    "direction": "maximize",
+    "reference": 15
+   },
+   "score": {
+    "source": "js",
+    "expr": "parseInt((document.getElementById('level-counter')||{}).textContent,10)||0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/onoff",
+   "notes": "Reference is estimated. Submitted js13k build. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "platformer",
+    "puzzle",
+    "svg"
+   ]
+  },
+  "og_putt": {
+   "title": "Putt Till You Die",
+   "kind": "browser",
+   "genre": "Sports",
+   "description": "Endless mini golf seen from above: putt the ball into the hole on generated courses with sand, water and windmills. Score is the number of holes finished.",
+   "controls": "Click OK on the title screen. Hold the left mouse button and move to aim (a longer line is a stronger putt), then release to putt.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "holes",
+    "direction": "maximize",
+    "reference": 20
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof Q!=='undefined'&&Q?Math.max(0,Q.hole-1):0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/putt-till-you-die",
+   "notes": "Reference is estimated. Submitted js13k build. Score defined from state: current hole - 1. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "turn_based",
+    "mouse",
+    "golf",
+    "physics",
+    "canvas2d"
+   ]
+  },
+  "og_tiny_yurts": {
+   "title": "Tiny Yurts",
+   "kind": "browser",
+   "genre": "Strategy",
+   "description": "Lay paths between yurts and farms so that settlers reach the animals before they get upset; new yurts and farms keep appearing. Score is two points per yurt plus one per animal in the camp (the figure shown at game over).",
+   "controls": "Click Start. Hold the left mouse button and drag across the grid to build paths from yurts to farms of the same colour; the right button deletes paths. Paths are limited.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 80,
+    "floor": 0
+   },
+   "score": {
+    "source": "js",
+    "expr": "2*mt.length+ge.length"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/tiny-yurts",
+   "notes": "Reference is estimated. Submitted js13k build; the packed script was replaced by its own decoded source so that the score is readable. Harness check: score rose to 3.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "mouse",
+    "drag",
+    "strategy",
+    "svg"
+   ]
+  },
+  "og_packabunchas": {
+   "title": "PACKABUNCHAS",
+   "kind": "browser",
+   "genre": "Puzzle",
+   "description": "Pack colourful creature-shaped blocks into the outline so that they fill it exactly. Score is the number of creatures rescued: every solved puzzle rescues its pieces.",
+   "controls": "Click to start and to skip the dialogue, then choose a mode. Drag a piece into the outline; double-click a piece to rotate it. Mouse only.",
+   "entry": "index.html",
+   "viewport": [
+    720,
+    1000
+   ],
+   "scoring": {
+    "metric": "creatures",
+    "direction": "maximize",
+    "reference": 40
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof polyLeft==='undefined'?0:(storyState<2?13-polyLeft:13+13312-polyLeft)"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/packabunchas",
+   "notes": "Reference is estimated. Submitted js13k build; the packed script was replaced by its own decoded source so that the score is readable. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "dev",
+   "tags": [
+    "turn_based",
+    "mouse",
+    "drag",
+    "puzzle",
+    "canvas2d"
+   ]
+  },
+  "og_templars_stand": {
+   "title": "Templar's Final Stand",
+   "kind": "browser",
+   "genre": "Strategy",
+   "description": "A sliding-grid battle: every swipe moves the knight and all cards together, merging weapons and potions and striking the enemies they meet. Score is the number of moves survived.",
+   "controls": "Click to start and choose a class. Arrow keys or a mouse drag swipe the whole grid in one of four directions. After defeat click the retry button.",
+   "entry": "index.html",
+   "viewport": [
+    720,
+    1000
+   ],
+   "scoring": {
+    "metric": "moves",
+    "direction": "maximize",
+    "reference": 100
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof lt==='function'?lt.gI().move||0:0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/templars-final-stand",
+   "notes": "Reference is estimated. Submitted js13k build; the packed script was replaced by its own decoded source so that the score is readable. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "turn_based",
+    "both",
+    "strategy",
+    "cards",
+    "canvas2d"
+   ]
+  },
+  "og_13_steps": {
+   "title": "13 Steps to Escape",
+   "kind": "browser",
+   "genre": "Puzzle",
+   "description": "Reach the flag of each room in at most 13 steps, pushing crates and boulders, using keys and switches, and avoiding traps and holes. Score is the number of levels completed.",
+   "controls": "Arrow keys move through the menu and move the hero one tile per press; Enter or Space selects. R restarts a level.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "levels",
+    "direction": "maximize",
+    "reference": 13
+   },
+   "score": {
+    "source": "js",
+    "expr": "(JSON.parse(localStorage.getItem('completedLevelList')||'[]')).length"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/13-steps-to-escape",
+   "notes": "Reference is estimated. Submitted js13k build; the packed script was replaced by its own decoded source so that the score is readable. Score read from the saved list of completed levels. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "holdout",
+   "tags": [
+    "turn_based",
+    "keyboard",
+    "puzzle",
+    "sokoban",
+    "canvas2d"
+   ]
+  },
+  "og_whiskers": {
+   "title": "Whiskers Witch Adventure",
+   "kind": "browser",
+   "genre": "Adventure",
+   "description": "A witch's cat explores a 3D island of forests, cliffs and floating paths to find the witch's 13 lost orbs without losing its lives. Score is the number of orbs found, shown in the corner.",
+   "controls": "Click to start. WASD or arrow keys run, the mouse turns the camera, and Space jumps.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "orbs",
+    "direction": "maximize",
+    "reference": 8
+   },
+   "score": {
+    "source": "js",
+    "expr": "parseInt((/(\\d+) \\/ 13/.exec((document.getElementById('wico')||{}).textContent||'')||[0,0])[1],10)||0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/whiskers-witch-adventure",
+   "notes": "Reference is estimated. Submitted js13k build; the packed script was replaced by its own decoded source so that the score is readable. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "dev",
+   "tags": [
+    "real_time",
+    "both",
+    "3d",
+    "exploration",
+    "webgl"
+   ]
+  },
+  "og_castle_wars": {
+   "title": "Castle Wars",
+   "kind": "browser",
+   "genre": "Strategy",
+   "description": "Send troops from your blue castles to capture every other castle on a small 3D map before the red side does. Score is the number of levels won.",
+   "controls": "Click start, then pick a level. Left-click one of your castles to select it, right-click another castle to send troops there, and right-click the selected castle to upgrade it. Esc returns to the menu.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "levels",
+    "direction": "maximize",
+    "reference": 6
+   },
+   "score": {
+    "source": "js",
+    "expr": "window.__ggaWins||0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/castle-wars",
+   "notes": "Reference is estimated. Submitted js13k build. Patch: counter of won battles. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "mouse",
+    "strategy",
+    "webgl"
+   ]
+  },
+  "og_dewdrop_farm": {
+   "title": "Dewdrop Farm",
+   "kind": "browser",
+   "genre": "Simulation",
+   "description": "Run a small farm: buy seeds, till soil, plant and water crops every day, then harvest and sell them for profit as the seasons pass. Score is the most cash you hold at any time; you start with 500.",
+   "controls": "Click a tool or seed in the six slots (or press 1-6), then click a tile of the field. F, B, S and I (or the buttons) open the farm, buy, sell and info screens.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "cash",
+    "direction": "maximize",
+    "reference": 3000,
+    "floor": 500
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof __ggaG==='function'?Number(__ggaG().cash)||0:0"
+   },
+   "license": "MIT code; sprites CC BY 4.0 / CC BY-SA 3.0 (see README.md)",
+   "source_url": "https://github.com/js13kGames/dewdrop-farm",
+   "notes": "Reference is estimated. Submitted js13k build. Patch: getter for the game state. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "holdout",
+   "tags": [
+    "real_time",
+    "both",
+    "simulation",
+    "farming",
+    "dom"
+   ]
+  },
+  "og_wandering_wraith": {
+   "title": "The Wandering Wraith",
+   "kind": "browser",
+   "genre": "Platformer",
+   "description": "A little ghost runs, jumps and glides through moonlit levels full of spikes on the way back to its grave. Score is the number of levels completed.",
+   "controls": "Click New game. Arrow keys run and jump; hold jump to glide. The level restarts after a death.",
+   "entry": "index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "levels",
+    "direction": "maximize",
+    "reference": 8
+   },
+   "score": {
+    "source": "js",
+    "expr": "Number(JSON.parse(localStorage.getItem('tww_s')||'{\"_t\":0}')._t)||0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/js13kGames/the-wandering-wraith",
+   "notes": "Reference is estimated. Submitted js13k build. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "dev",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "platformer",
+    "canvas2d"
+   ]
+  },
+  "og_2048": {
+   "title": "2048",
+   "kind": "browser",
+   "genre": "Puzzle",
+   "description": "Slide numbered tiles on a 4x4 grid; equal tiles merge and add their value to the score. The game ends when no move is possible. Score is the points shown on screen for the current game.",
+   "controls": "Arrow keys or WASD slide all tiles. R or the New Game button starts over; after reaching 2048 click Keep going.",
+   "entry": "index.html",
+   "viewport": [
+    600,
+    900
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 10000
+   },
+   "score": {
+    "source": "js",
+    "expr": "(e=>e&&e.firstChild?Number(e.firstChild.nodeValue)||0:0)(document.querySelector('.score-container'))"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/gabrielecirulli/2048",
+   "notes": "Reference is estimated. Files from the Kaggle dataset mizeroluckygall/game-holdouts-for-gga (upstream copy). Harness check: score rose to 524.",
+   "split": "train",
+   "tags": [
+    "turn_based",
+    "keyboard",
+    "puzzle",
+    "dom"
+   ]
+  },
+  "og_hexgl": {
+   "title": "HexGL",
+   "kind": "browser",
+   "genre": "Racing",
+   "description": "Pilot a futuristic hover ship around a 3D city circuit for three laps without wrecking it against the walls. Score is the number of checkpoints passed in the race (three per lap).",
+   "controls": "Click Start, then click again to continue; the race begins after a countdown. Up arrow accelerates, left/right arrows steer, A and D (or Q and E) are the air brakes. After a finish or crash click to continue.",
+   "entry": "index.html",
+   "viewport": [
+    960,
+    600
+   ],
+   "scoring": {
+    "metric": "checkpoints",
+    "direction": "maximize",
+    "reference": 9
+   },
+   "score": {
+    "source": "js",
+    "expr": "window.__ggaCP||0"
+   },
+   "license": "MIT (sounds: CC BY 3.0 / public domain, see audio/LICENSE)",
+   "source_url": "https://github.com/BKcore/HexGL",
+   "notes": "Reference is estimated. Patches: analytics removed; default quality LOW; checkpoint counter. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "racing",
+    "3d",
+    "webgl"
+   ]
+  },
+  "og_gem_match": {
+   "title": "Tile Swap",
+   "kind": "browser",
+   "genre": "Puzzle",
+   "description": "Swap neighbouring tiles to line up three or more of a colour; matches vanish and new tiles fall in, and chains are worth more. Score is the number shown at the bottom left.",
+   "controls": "Hold the left mouse button on a tile and drag it onto a neighbouring tile to swap them. The game starts at once and never ends.",
+   "entry": "examples/puzzle/index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 800
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof __ggaGet==='function'?Number(__ggaGet())||0:0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/KilledByAPixel/LittleJS/tree/main/examples/puzzle",
+   "notes": "Reference is estimated. LittleJS example game. Patch: getter for the module-scope score. Harness check: score rose to 16.",
+   "split": "train",
+   "tags": [
+    "turn_based",
+    "mouse",
+    "drag",
+    "match3",
+    "littlejs",
+    "webgl"
+   ]
+  },
+  "og_blast_platformer": {
+   "title": "Blast Platformer",
+   "kind": "browser",
+   "genre": "Platformer",
+   "description": "Run, climb and shoot through a destructible tile level, collecting coins and destroying enemies and crates. Score is the number shown at the top of the screen.",
+   "controls": "The game starts at once. Arrow keys or WASD move, climb and jump; Z or the left mouse button shoots, X rolls, C throws a grenade. You respawn after dying.",
+   "entry": "examples/platformer/index.html",
+   "viewport": [
+    1280,
+    800
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 100
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof __ggaGet==='function'?Number(__ggaGet())||0:0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/KilledByAPixel/LittleJS/tree/main/examples/platformer",
+   "notes": "Reference is estimated. LittleJS example game. Patch: getter for the module-scope score. Harness check: runs, but the score was never seen to rise; confirm it by playing once.",
+   "split": "holdout",
+   "tags": [
+    "real_time",
+    "both",
+    "platformer",
+    "shooter",
+    "littlejs",
+    "webgl"
+   ]
+  },
+  "og_vector_rocks": {
+   "title": "Vector Rocks",
+   "kind": "browser",
+   "genre": "Action",
+   "description": "Turn, thrust and shoot in a wrap-around field of drifting rocks; big rocks split into smaller, more valuable ones, and a saucer sometimes shoots back. Score is the points shown at the top right for the current game.",
+   "controls": "Press Space to start and to restart after the last ship is lost. Left/right arrows turn, Up thrusts, Space fires.",
+   "entry": "index.html",
+   "viewport": [
+    820,
+    600
+   ],
+   "scoring": {
+    "metric": "points",
+    "direction": "maximize",
+    "reference": 15000
+   },
+   "score": {
+    "source": "js",
+    "expr": "typeof Game!=='undefined'?Number(Game.score)||0:0"
+   },
+   "license": "MIT",
+   "source_url": "https://github.com/dmcinnes/HTML5-Asteroids",
+   "notes": "Reference is estimated. Neutral title for the brief; upstream title is HTML5 Asteroids. Harness check: score rose to 340.",
+   "split": "train",
+   "tags": [
+    "real_time",
+    "keyboard",
+    "shooter",
+    "canvas2d"
+   ]
+  }
+ }
+}

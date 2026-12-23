@@ -1,0 +1,15 @@
+{
+  "game": "tk_catch",
+  "agent": "/mnt/c/Users/lappy/Desktop/gaming_agent_kaggle/agents/template_agent.py",
+  "minutes": 0.5,
+  "steps": 150,
+  "status": "ok",
+  "score": 0.08333333333333333,
+  "raw_best": 5.0,
+  "backend": "native",
+  "render_stats": {
+    "speed": 1.0,
+    "late_captures": 0,
+    "relaunches": 0
+  }
+}

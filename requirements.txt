@@ -1,0 +1,12 @@
+# PyTorch with CUDA: install first from the CUDA index
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+numpy
+pyyaml
+pandas
+matplotlib
+tqdm
+pillow
+opencv-python-headless
+tensorboard
+pytest
+ipykernel

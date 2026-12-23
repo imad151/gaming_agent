@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Coin Dash</title>
+<style>html,body{margin:0;background:#111;overflow:hidden}canvas{display:block;margin:auto}</style></head>
+<body><canvas id="c" width="800" height="600"></canvas>
+<script>
+// Example third-party browser game. Reports its score the ggalab way:
+//   window.__ggaScore (number) and window.__ggaState ('menu' | 'playing' | 'terminal').
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+const keys = {};
+addEventListener('keydown', e => { keys[e.key] = true; if (e.key === ' ' && state !== 'playing') start(); });
+addEventListener('keyup', e => { keys[e.key] = false; });
+c.addEventListener('mousedown', () => { if (state !== 'playing') start(); });
+let state = 'menu', player, coins, enemies, score = 0, best = 0, t = 0;
+window.__ggaState = 'menu'; window.__ggaScore = 0;
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+function start() {
+  state = 'playing'; score = 0; t = 0;
+  player = {x: 400, y: 300};
+  coins = Array.from({length: 5}, () => ({x: 40 + rnd() * 720, y: 40 + rnd() * 520}));
+  enemies = Array.from({length: 3}, () => ({x: rnd() * 800, y: 0, vx: 2 + rnd() * 2, vy: 2 + rnd() * 2}));
+}
+function step() {
+  if (state === 'playing') {
+    t++;
+    const s = 5;
+    if (keys.ArrowLeft || keys.a) player.x -= s;
+    if (keys.ArrowRight || keys.d) player.x += s;
+    if (keys.ArrowUp || keys.w) player.y -= s;
+    if (keys.ArrowDown || keys.s) player.y += s;
+    player.x = Math.max(10, Math.min(790, player.x)); player.y = Math.max(10, Math.min(590, player.y));
+    for (const co of coins) if (Math.hypot(co.x - player.x, co.y - player.y) < 22) {
+      score++; co.x = 40 + rnd() * 720; co.y = 40 + rnd() * 520;
+    }
+    for (const e of enemies) {
+      e.x += e.vx; e.y += e.vy;
+      if (e.x < 0 || e.x > 800) e.vx *= -1;
+      if (e.y < 0 || e.y > 600) e.vy *= -1;
+      if (t > 60 && Math.hypot(e.x - player.x, e.y - player.y) < 24) { state = 'terminal'; best = Math.max(best, score); }
+    }
+    if (t % 600 === 0) enemies.push({x: 0, y: 0, vx: 3, vy: 2.5});
+  }
+  window.__ggaScore = score; window.__ggaState = state;
+  draw(); requestAnimationFrame(step);
+}
+function draw() {
+  ctx.fillStyle = '#111'; ctx.fillRect(0, 0, 800, 600);
+  ctx.fillStyle = '#fff'; ctx.font = '20px monospace'; ctx.fillText(`Score: ${score}  Best: ${best}`, 10, 24);
+  if (state !== 'playing') {
+    ctx.font = '36px monospace';
+    ctx.fillText(state === 'menu' ? 'COIN DASH - press Space' : 'GAME OVER - press Space', 170, 300);
+    return;
+  }
+  ctx.fillStyle = '#ffd400'; for (const co of coins) { ctx.beginPath(); ctx.arc(co.x, co.y, 9, 0, 7); ctx.fill(); }
+  ctx.fillStyle = '#ff3b3b'; for (const e of enemies) ctx.fillRect(e.x - 12, e.y - 12, 24, 24);
+  ctx.fillStyle = '#4ad0ff'; ctx.fillRect(player.x - 10, player.y - 10, 20, 20);
+}
+step();
+</script></body></html>
